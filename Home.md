@@ -4,5 +4,4 @@
 
 ## ОГЛАВЛЕНИЕ
 - [Описание main](https://github.com/partyjek/trpo/wiki/main)
-- страница 2
-- страница 3
+- [Описание functions](https://github.com/partyjek/trpo/wiki/functions)
