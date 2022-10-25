@@ -7,3 +7,4 @@
 - [Описание программы](https://github.com/partyjek/trpo/wiki/Info)
 - [Описание main](https://github.com/partyjek/trpo/wiki/main)
 - [Описание functions](https://github.com/partyjek/trpo/wiki/functions)
+- [Руководство пользователя](https://github.com/partyjek/trpo/wiki/User-guide)
